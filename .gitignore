@@ -1,0 +1,7 @@
+.env
+test.py
+research_output.txt
+# add resAIagent_ve folder
+resAIagent_ve/
+
+__pycache__/tools.cpython-314.pyc
